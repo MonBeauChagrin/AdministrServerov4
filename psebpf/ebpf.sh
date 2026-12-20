@@ -1,0 +1,1 @@
+sudo bpftrace -e 'tracepoint:syscalls:sys_enter_clone { @clone_count = count(); }interval:s:5 { exit(); }'

@@ -1,0 +1,11 @@
+[Unit]
+Description=Run eBPF clone() metric updater every 15 seconds
+
+[Timer]
+OnBootSec=10s
+OnUnitActiveSec=15s
+AccuracySec=1s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

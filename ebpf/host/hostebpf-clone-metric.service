@@ -1,0 +1,8 @@
+[Unit]
+Description=Update eBPF clone() metric for Prometheus
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/ebpf_clone_metric.sh 10
+User=root
